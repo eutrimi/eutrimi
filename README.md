@@ -1,4 +1,4 @@
-# Hi there, I'm eutrimi 👋
+# Hi there, I'm Eutycus Nyaga 
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Software+Developer;Problem+Solver;Tech+Enthusiast;Continuous+Learner" alt="Typing SVG" />
@@ -10,11 +10,11 @@
 
 I am a passionate **Software Developer** with a solid foundation in core web technologies and backend development. I enjoy turning ideas into practical, efficient solutions, exploring new tech stacks, and continuously refining my craft.
 
-- 🔭 **I’m currently focused on:** Building full-stack web applications and mastering backend architectures.
-- 🌱 **I’m currently learning:** Modern frameworks, RESTful API design, and system optimization.
-- 💡 **I enjoy:** Solving real-world problems through clean, maintainable code.
-- 💬 **Ask me about:** HTML, CSS, JavaScript, Python, and MySQL.
-- ⚡ **Fun fact:** I believe every complex problem can be broken down into simpler, solvable pieces.
+-  **I’m currently focused on:** Building full-stack web applications and mastering backend architectures.
+-  **I’m currently learning:** Modern frameworks, RESTful API design, and system optimization.
+-  **I enjoy:** Solving real-world problems through clean, maintainable code.
+-  **Ask me about:** HTML, CSS, JavaScript, Python, and MySQL.
+-  **Fun fact:** I believe every complex problem can be broken down into simpler, solvable pieces.
 
 ---
 
@@ -52,13 +52,13 @@ I am a passionate **Software Developer** with a solid foundation in core web tec
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <a href="https://linkedin.com/in/eutycus-murimi3" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:eutycusnyaga42@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://twitter.com/YOUR_TWITTER" target="_blank">
+  <a href="https://twitter.com/eutrimi" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
   </a>
 </p>
